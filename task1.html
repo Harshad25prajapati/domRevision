@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <!-- <h1 id="change">Hello</h1> 
+  <button onclick="multichange()">Click</button> 
+
+
+  <script>
+    function multichange(){
+        let i=document.getElementById('change')
+
+        i.innerHTML='<h3>Good morning</h3>'
+        i.style.color='red'
+        i.style.backgroundColor='green'
+    }
+
+  </script> -->
+
+ <script>
+    let i=1
+    function myhandle(){
+        let j=document.getElementById('test')
+        if(i%2==0){
+            j.style.fontSize='100px'
+            j.style.color='red'
+            j.innerHTML='Very good'
+            j.style.backgroundColor='red'
+        }else{
+            j.style.fontSize="50px"
+            j.style.color='green'
+            j.innerHTML='not good'  
+        }
+        i++
+    }
+ </script>
+
+
+
+  <h2 id="test">Good</h2>
+  <button onclick="myhandle()">click</button>
+</body>
+</html>

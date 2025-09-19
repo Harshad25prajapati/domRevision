@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Dom => Document object model -->
+
+    <!-- Event wise [click,dblclick,mouseup,mousedown.....] -->
+
+    <!-- Selector[tag[index]0,class[index]0,id[one]] -->
+
+    <!-- innerHTMl, innerText -->
+
+    <h1>Hello</h1>
+    <h1>Hello</h1>
+    <h1>Hello</h1>
+    <button onclick="document.getElementsByTagName('h1')[2].innerHTML='<h6>Good morning</h6>'">Click</button>
+
+
+   <h2 class="test">bye bye</h2>
+   <h2 class="test">bye bye</h2>
+   <h2 class="test">bye bye</h2>
+   <h2 class="test">bye bye</h2>
+   <h2 class="test">bye bye</h2>
+
+   <button onclick="document.getElementsByClassName('test')[3].innerText='Good afternoon'">Change by class</button>
+
+
+
+   <p id="byId">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tenetur voluptates sit odio quaerat magni rem, quas at suscipit dolores id officiis veniam voluptatum cum sed repellendus autem ipsa non maxime.</p>
+   
+
+   <button onclick="document.getElementById('byId').innerHTML='<h1>Id by change </h1>'"> Id by change</button>
+</body>
+</html>

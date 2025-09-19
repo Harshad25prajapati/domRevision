@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+
+<style>
+    .box{
+        width: 300px;
+        height: 300px;
+        background-image: url("https://thumbs.dreamstime.com/b/lakeside-nature-walk-way-photograph-showing-beautiful-curving-wooden-board-walkway-tropical-park-natural-style-34127577.jpg");
+
+    }
+</style>
+<body>
+   <img src="https://images.pexels.com/photos/47547/squirrel-animal-cute-rodents-47547.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="" width="500px" height="500px" id="image"> 
+   <br><br>
+   <br>
+   <br>
+   <div class="box">
+
+   </div>
+
+
+
+   <button onclick="changeimg()">Change image</button>
+   <button onclick="bgimageChange()">change BGIMAGE</button>
+
+
+   <script>
+    function changeimg(){
+        var i=document.getElementById('image')
+        i.src="https://i.pinimg.com/474x/10/41/51/104151d7be9896d58ca742d58ef69d41.jpg"
+    }
+
+
+    function bgimageChange(){
+                 var j = document.getElementsByClassName('box')[0]
+               j.style.backgroundImage = "url(https://media.istockphoto.com/id/814423752/photo/eye-of-model-with-colorful-art-make-up-close-up.jpg?s=612x612&w=0&k=20&c=l15OdMWjgCKycMMShP8UK94ELVlEGvt7GmB_esHWPYE=)"
+    }
+   </script>
+</body>
+</html>
